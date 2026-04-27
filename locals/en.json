@@ -1,0 +1,15 @@
+{
+    "bookNotFound": "Book not found",
+    "bookDeleted": "Book deleted successfully",
+    "bookUpdated": "Book updated successfully",
+    "bookCreated": "Book created successfully",
+    "bookNameRequired": "Book name is required",
+    "bookNameLength": "Book name must be between 5 and 100 characters",
+    "countInStockRequired": "Stock count is required",
+    "countInStockRange": "Stock count must be between 5 and 100",
+    "priceRequired": "Price is required",
+    "priceRange": "Price must be between $1 and $100",
+    "imageRequired": "Image is required",
+    "imageUrlValid": "Image must be a valid URL",
+    "bookIdInvalid": "Book ID must be a valid MongoDB ObjectId"
+}

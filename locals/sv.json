@@ -1,0 +1,15 @@
+{
+    "bookNotFound": "Boken hittades inte",
+    "bookDeleted": "Boken raderades framgångsrikt",
+    "bookUpdated": "Boken uppdaterades framgångsrikt",
+    "bookCreated": "Boken skapades framgångsrikt",
+    "bookNameRequired": "Boktitel krävs",
+    "bookNameLength": "Boktitel måste vara mellan 5 och 100 tecken",
+    "countInStockRequired": "Lagerantal krävs",
+    "countInStockRange": "Lagerantal måste vara mellan 5 och 100",
+    "priceRequired": "Pris krävs",
+    "priceRange": "Pris måste vara mellan $1 och $100",
+    "imageRequired": "Bild krävs",
+    "imageUrlValid": "Bild måste vara en giltig URL",
+    "bookIdInvalid": "Bok-ID måste vara ett giltigt MongoDB ObjectId"
+}
