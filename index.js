@@ -23,13 +23,14 @@ app.use(express.json());
 app.use("/books", bookRouter);
 const port = 3000;
 
-app.listen(port, () => {
-  console.log(`App listening on port ${port}`);
-});
-
 mongoose
   .connect(connectionString)
-  .then(() => console.log("connected to MongoDB"))
+  .then(() => {
+    console.log("connected to MongoDB");
+    app.listen(port, () => {
+      console.log(`App listening on port ${port}`);
+    });
+  })
   .catch((error) => {
     console.log(error);
   });
